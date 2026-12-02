@@ -1,1 +1,243 @@
-<div class="ass">HELLO WORLD!</div>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.9/js/bootstrap.min.js"
+      integrity="sha512-e4zOZ7FnTZI7kJRWkYI2JKl3+U1FbaFBGa6dOOO6uzKg78sRp48AqLVMpOPjezjoSn4M8RsrbBAvQclR3x7riA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <link rel="stylesheet" href="/main.css" />
+  </head>
+
+  <body>
+    <div class="frame">
+      <div class="main_frame">
+        <div class="left_frame">
+          <!-- Left 1 -->
+          <div class="left_1">
+            <div class="left_1-1">
+              <img
+                src="/author/images/profile.jpg"
+                width="156px"
+                height="142px"
+                alt="Profile Picture"
+              />
+            </div>
+            <div class="left_1-2"><%= user.name %></div>
+            <div class="left_1-3"><%= user.profession %></div>
+            <div class="left-icons">
+              <a class="link_href" href="">
+                <div class="icon">
+                  <i
+                    class="fa-brands fa-facebook fa-spin"
+                    style="color: rgb(116, 192, 252)"
+                  ></i>
+                </div>
+              </a>
+              <a class="link_href" href="">
+                <div class="icon">
+                  <i
+                    class="fa-brands fa-instagram fa-bounce"
+                    style="color: rgb(116, 192, 252)"
+                  ></i>
+                </div>
+              </a>
+              <a class="link_href" href="">
+                <div class="icon">
+                  <i
+                    class="fa-brands fa-square-twitter fa-jello"
+                    style="color: rgb(116, 192, 252)"
+                  ></i>
+                </div>
+              </a>
+              <a class="link_href" href="">
+                <div class="icon">
+                  <i
+                    class="fa-brands fa-linkedin fa-flip-360"
+                    style="color: rgb(116, 192, 252)"
+                  ></i>
+                </div>
+              </a>
+              <a class="link_href" href="">
+                <div class="icon">
+                  <i
+                    class="fa-brands fa-youtube fa-shake"
+                    style="color: rgb(116, 192, 252)"
+                  ></i>
+                </div>
+              </a>
+              <a class="link_href" href="">
+                <div class="icon">
+                  <i
+                    class="fa-brands fa-dribbble fa-bounce"
+                    style="color: rgb(116, 192, 252)"
+                  ></i>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="marginer"></div>
+          <!-- Left 2 -->
+          <div class="left_2">
+            <div class="left_2-1">
+              <div class="left_2-1-1">Age:</div>
+              <div class="left_2-1-2"><%= user.age %></div>
+            </div>
+            <div class="left_2-1">
+              <div class="left_2-1-1">Residence:</div>
+              <div class="left_2-1-2"><%= user.residence %></div>
+            </div>
+            <div class="left_2-1">
+              <div class="left_2-1-1">Freelance:</div>
+              <div class="left_2-1-2" style="color: #7eb942">Available</div>
+            </div>
+            <div class="left_2-1">
+              <div class="left_2-1-1">Address:</div>
+              <div class="left_2-1-2"><%= user.adress %></div>
+            </div>
+          </div>
+          <div class="marginer"></div>
+          <!-- Left 3 -->
+          <div class="left_3">
+            <div class="left_3-1">Languages</div>
+
+            <div class="left_3-2">
+              <div class="left_3-2-1"><%= user.languages[0] %></div>
+              <div class="left_3-2-2">100%</div>
+            </div>
+            <div class="left_3-3">
+              <div class="left_3-3-1" style="width: 100%"></div>
+            </div>
+
+            <div class="left_3-2">
+              <div class="left_3-2-1"><%= user.languages[1] %></div>
+              <div class="left_3-2-2">80%</div>
+            </div>
+            <div class="left_3-3">
+              <div class="left_3-3-1" style="width: 80%"></div>
+            </div>
+
+            <div class="left_3-2">
+              <div class="left_3-2-1"><%= user.languages[2] %></div>
+              <div class="left_3-2-2">60%</div>
+            </div>
+            <div class="left_3-3">
+              <div class="left_3-3-1" style="width: 60%"></div>
+            </div>
+          </div>
+          <div class="marginer"></div>
+          <!-- Left 4 -->
+          <div class="left_4">
+            <div class="left_4-1">Skills</div>
+
+            <div class="left_4-2">
+              <div class="left_4-2-1"><%= user.skills[0] %></div>
+              <div class="left_4-2-2">90%</div>
+            </div>
+            <div class="left_4-4">
+              <div class="left_4-3-1" style="width: 90%"></div>
+            </div>
+
+            <div class="left_4-2">
+              <div class="left_4-2-1"><%= user.skills[1] %></div>
+              <div class="left_4-2-2">85%</div>
+            </div>
+            <div class="left_4-4">
+              <div class="left_4-3-1" style="width: 85%"></div>
+            </div>
+
+            <div class="left_4-2">
+              <div class="left_4-2-1"><%= user.skills[2] %></div>
+              <div class="left_4-2-2">80%</div>
+            </div>
+            <div class="left_4-4">
+              <div class="left_4-3-1" style="width: 80%"></div>
+            </div>
+
+            <div class="left_4-2">
+              <div class="left_4-2-1"><%= user.skills[3] %></div>
+              <div class="left_4-2-2">100%</div>
+            </div>
+            <div class="left_4-4">
+              <div class="left_4-3-1" style="width: 100%"></div>
+            </div>
+            <div class="left_4-2">
+                <div class="left_4-2-1"><%= user.skills[4] %></div>
+                <div class="left_4-2-2">50%</div>
+            </div>
+            <div class="left_4-4">
+              <div class="left_4-3-1" style="width: 50%"></div>
+            </div>
+          </div>
+          <div class="marginer"></div>
+          <!-- Left 5 -->
+          <div class="left_5">
+            <div class="left_5-1">Extra Skills</div>
+
+            <div class="left_5-2">
+              <div class="left_5-icon">
+                <i class="fa-regular fa-clone"></i>
+              </div>
+              <div class="left_5-text"><%= user.extra_skills[0] %></div>
+            </div>
+
+            <div class="left_5-2">
+              <div class="left_5-icon">
+                <i class="fa-regular fa-clone"></i>
+              </div>
+              <div class="left_5-text"><%= user.extra_skills[1] %></div>
+            </div>
+
+            <div class="left_5-2">
+              <div class="left_5-icon">
+                <i class="fa-regular fa-clone"></i>
+              </div>
+              <div class="left_5-text"><%= user.extra_skills[2] %></div>
+            </div>
+
+            <div class="left_5-2">
+              <div class="left_5-icon">
+                <i class="fa-regular fa-clone"></i>
+              </div>
+              <div class="left_5-text"><%= user.extra_skills[3] %></div>
+            </div>
+          </div>
+          <div class="marginer"></div>
+        </div>
+<!-- midle_frame -->
+        <div class="middle_frame">
+  <div class="midd_top">
+    <div class="midd_top-left">
+      <div class="midd_top-title">
+        <%= user.profession %> in <%= user.work_place %>
+      </div>
+      <div class="midd_top-desc">
+        <%= user.about_me %>
+      </div>
+      <a class="hire_btn" href="">
+        HIRE ME <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </div>
+
+    <div class="midd_top-right">
+      <img src="/author/images/image.png" alt="Author Image" />
+    </div>
+  </div>
+</div>
+
+        <div class="right_frame"></div>
+      </div>
+    </div>
+  </body>
+</html>
