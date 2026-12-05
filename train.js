@@ -2,17 +2,26 @@ console.log("TRAIN AREA!");
 
 ////###################
 ////HOME TASK
+//TASK A
+
+// Harf sifatida kiritilgan birinchi parametr, 
+// kiritilgan ikkinchi parametr tarkibida nechta ekanligini qaytaruvchi
+// Funktsiya tuzing
+
+// Masalan: countLetter("e", "engineer")
+// 'engineer' so'zi tarkibida 'e' harfi 3 marotaba takrorlanganligi uchun
+// 3 sonini qaytaradi
+
 function countLetter(letter, word) { 
     let count = 0;
-    for (let a = 0; a < word.length; a++) {
-        if (word[a] === letter) {
-            count++
+    for (let i = 0; i < word.length; i++) {
+        if (word[i] === letter) {
+            count++;
         }
     }
     return count;
 };
-let counter = countLetter;
-console.log("answer:", counter("a", "aaaaaaaaa"));
+console.log("answer:", countLetter("e", "engineer")); //3
 
 
 console.log("JACK MA's quotes ");
