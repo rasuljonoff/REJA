@@ -12,7 +12,7 @@ console.log("TRAIN AREA!");
 // 'engineer' so'zi tarkibida 'e' harfi 3 marotaba takrorlanganligi uchun
 // 3 sonini qaytaradi
 
-function countLetter(letter, word) { 
+function countLetter(word, letter) { 
     let count = 0;
     for (let i = 0; i < word.length; i++) {
         if (word[i] === letter) {
@@ -21,18 +21,18 @@ function countLetter(letter, word) {
     }
     return count;
 };
-console.log("answer:", countLetter("e", "engineer")); //3
+console.log("answer:", countLetter("engineer", "e")); //3
 
 
-console.log("JACK MA's quotes ");
-const list = [
-    "Be a good student.",// 0-20;
-    "Follow a good boss and join a good company to learn how to do things properly.",//20-30;
-    "If you want to do something yourself, just do it. You still can afford to lose, to fail.",//30-40;
-    "Do things you are good at, and not do things that 'oh, that's very interesting, I want to try something new' — it's a bit dangerous.",//40-50;
-    "Spend time training and developing young people, the next generation.",//50-60;
-    "Better stay with your grandchildren."//60:
-];
+// console.log("JACK MA's quotes ");
+// const list = [
+//     "Be a good student.",// 0-20;
+//     "Follow a good boss and join a good company to learn how to do things properly.",//20-30;
+//     "If you want to do something yourself, just do it. You still can afford to lose, to fail.",//30-40;
+//     "Do things you are good at, and not do things that 'oh, that's very interesting, I want to try something new' — it's a bit dangerous.",//40-50;
+//     "Spend time training and developing young people, the next generation.",//50-60;
+//     "Better stay with your grandchildren."//60:
+// ];
 
 //// CALLBACK FUNCTIONS:
 // function giveanAdvice(a, callback) {
