@@ -56,6 +56,23 @@ document.addEventListener("click", function (e) {
 
     //edit operations
      if(e.target.classList.contains("edit-me")) {
-        alert("you pressed edit-me");
+       let userInput = prompt("Enter Your Changes", e.target.parentElement.parentElement.querySelector(".item-text").innerHTML);
+       if (userInput) {
+        axios.post("/edit-item", {
+            id: e.target.getAttribute("data-id"),
+            new_input: userInput,
+       }).then(response => {
+         console.log(response.data);
+       }).catch(err => {
+        console.log("Please Try Again Something Went Wrong!")
+       });
+       }
     }
+});
+
+document.getElementById("clean-all").addEventListener("click", function () {
+    axios.post("/delete_all", { delete_all: true}).then(response => {
+      alert(response.data.state);
+      document.location.reload();
+    })
 });

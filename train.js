@@ -2,59 +2,112 @@ console.log("TRAIN AREA!");
 
 ////###################
 ////HOME TASK
+//TASK D : 
 
-// //TASK C 
-// Shunday class tuzing tuzing nomi Shop, va uni constructoriga 3 hil mahsulot pass bolsin, hamda classning 3ta methodi bolsin, biri qoldiq, biri sotish va biri qabul. Har bir method ishga tushgan vaqt ham log qilinsin.
-// MASALAN: const shop = new Shop(4, 5, 2); shop.qoldiq() return hozir 20:40da 4ta non, 5ta lagmon va 2ta cola mavjud! shop.sotish('non', 3) & shop.qabul('cola', 4) & shop.qoldiq() return hozir 20:50da 1ta non, 5ta lagmon va 6ta cola mavjud!
-const moment = require("moment");
+//Shunday function tuzing, u 2ta string parametr ega bolsin, hamda agar har ikkala string bir hil harflardan iborat bolsa true aks holda false qaytarsin
 
+//MASALAN checkContent("mitgroup", "gmtiprou") return qiladi true;
 
-class Shop {
-  constructor(bread, lagman, cola) {
-    this.bread = bread;
-    this.lagman = lagman;
-    this.cola = cola;
-  }
-  checkStock() {
-    const time = moment().format("HH:mm:ss");
-    return `At ${time}, there are ${this.bread} bread, ${this.lagman} lagman, and ${this.cola} cola available!`;
+function checkContent(str1, str2) {
+  if (str1.length !== str2.length) {
+    return false;
   }
 
+  const sort1 = str1.split("").sort().join("");
+  const sort2 = str2.split("").sort().join("");
 
-  sell(product, amount) {
-    const time = moment().format("HH:mm:ss");
-    if (this[product] !== undefined) {
-      if (this[product] >= amount) {
-        this[product] -= amount;
-        console.log(`At ${time}, ${amount} ${product} sold!`);
-      } else {
-        console.log(`At ${time}, not enough ${product} in stock! (Available: ${this[product]})`);
-      }
-    } else {
-      console.log(`At ${time}, this product does not exist in the shop!`);
-    }
-  }
 
-  receive(product, amount) {
-    const time = moment().format("HH:mm:ss");
-    if (this[product] !== undefined) {
-      this[product] += amount;
-      console.log(`At ${time}, ${amount} ${product} received!`);
-    } else {
-      console.log(`At ${time}, we cannot accept this type of product!`);
-    }
-  }
+  return sort1 === sort2;
 }
 
-const shop = new Shop(4, 5, 1);
 
-console.log(shop.checkStock());
+console.log(checkContent("mitgroup", "gmtiprou")); // true
+console.log(checkContent("hello", "oehll")); 
 
-shop.sell("bread", 3);
 
-shop.receive("cola", 7);
 
-console.log(shop.checkStock());
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// // //TASK C 
+// // Shunday class tuzing tuzing nomi Shop, va uni constructoriga 3 hil mahsulot pass bolsin, hamda classning 3ta methodi bolsin, biri qoldiq, biri sotish va biri qabul. Har bir method ishga tushgan vaqt ham log qilinsin.
+// // MASALAN: const shop = new Shop(4, 5, 2); shop.qoldiq() return hozir 20:40da 4ta non, 5ta lagmon va 2ta cola mavjud! shop.sotish('non', 3) & shop.qabul('cola', 4) & shop.qoldiq() return hozir 20:50da 1ta non, 5ta lagmon va 6ta cola mavjud!
+// const moment = require("moment");
+
+
+// class Shop {
+//   constructor(bread, lagman, cola) {
+//     this.bread = bread;
+//     this.lagman = lagman;
+//     this.cola = cola;
+//   }
+//   checkStock() {
+//     const time = moment().format("HH:mm:ss");
+//     return `At ${time}, there are ${this.bread} bread, ${this.lagman} lagman, and ${this.cola} cola available!`;
+//   }
+
+
+//   sell(product, amount) {
+//     const time = moment().format("HH:mm:ss");
+//     if (this[product] !== undefined) {
+//       if (this[product] >= amount) {
+//         this[product] -= amount;
+//         console.log(`At ${time}, ${amount} ${product} sold!`);
+//       } else {
+//         console.log(`At ${time}, not enough ${product} in stock! (Available: ${this[product]})`);
+//       }
+//     } else {
+//       console.log(`At ${time}, this product does not exist in the shop!`);
+//     }
+//   }
+
+//   receive(product, amount) {
+//     const time = moment().format("HH:mm:ss");
+//     if (this[product] !== undefined) {
+//       this[product] += amount;
+//       console.log(`At ${time}, ${amount} ${product} received!`);
+//     } else {
+//       console.log(`At ${time}, we cannot accept this type of product!`);
+//     }
+//   }
+// }
+
+// const shop = new Shop(4, 5, 1);
+
+// console.log(shop.checkStock());
+
+// shop.sell("bread", 3);
+
+// shop.receive("cola", 7);
+
+// console.log(shop.checkStock());
 
 
 
