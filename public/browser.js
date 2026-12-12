@@ -63,6 +63,8 @@ document.addEventListener("click", function (e) {
             new_input: userInput,
        }).then(response => {
          console.log(response.data);
+         e.target.parentElement.parentElement.querySelector( ".item-text" )
+         .innerHTML = userInput;
        }).catch(err => {
         console.log("Please Try Again Something Went Wrong!")
        });
