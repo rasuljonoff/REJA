@@ -1,66 +1,50 @@
 console.log("TRAIN AREA!");
 
 ////###################
-////HOME TASK
-//TASK D : 
+//MITTASK K
+//Shunday function yozing, u string qabul qilsin va string ichidagi unli harflar sonini qaytarsin.
+// MASALAN: countVowels("string") return 1;
 
-//Shunday function tuzing, u 2ta string parametr ega bolsin, hamda agar har ikkala string bir hil harflardan iborat bolsa true aks holda false qaytarsin
+const countVowels = (str) => {
+  const vowels = "aeiouAEIUO";
+  let count = 0;
 
-//MASALAN checkContent("mitgroup", "gmtiprou") return qiladi true;
-
-function checkContent(str1, str2) {
-  if (str1.length !== str2.length) {
-    return false;
+  for (let char of str) {
+    if (vowels.includes(char)) {
+      count++;
+    }
   }
 
-  const sort1 = str1.split("").sort().join("");
-  const sort2 = str2.split("").sort().join("");
+  return count;
+};
 
+console.log(countVowels("string"));
 
-  return sort1 === sort2;
-}
+// ////HOME TASK
+// //TASK D :
 
+// //Shunday function tuzing, u 2ta string parametr ega bolsin, hamda agar har ikkala string bir hil harflardan iborat bolsa true aks holda false qaytarsin
 
-console.log(checkContent("mitgroup", "gmtiprou")); // true
-console.log(checkContent("hello", "oehll")); 
+// //MASALAN checkContent("mitgroup", "gmtiprou") return qiladi true;
 
+// function checkContent(str1, str2) {
+//   if (str1.length !== str2.length) {
+//     return false;
+//   }
 
+//   const sort1 = str1.split("").sort().join("");
+//   const sort2 = str2.split("").sort().join("");
 
+//   return sort1 === sort2;
+// }
 
+// console.log(checkContent("mitgroup", "gmtiprou")); // true
+// console.log(checkContent("hello", "oehll"));
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-// // //TASK C 
+// // //TASK C
 // // Shunday class tuzing tuzing nomi Shop, va uni constructoriga 3 hil mahsulot pass bolsin, hamda classning 3ta methodi bolsin, biri qoldiq, biri sotish va biri qabul. Har bir method ishga tushgan vaqt ham log qilinsin.
 // // MASALAN: const shop = new Shop(4, 5, 2); shop.qoldiq() return hozir 20:40da 4ta non, 5ta lagmon va 2ta cola mavjud! shop.sotish('non', 3) & shop.qabul('cola', 4) & shop.qoldiq() return hozir 20:50da 1ta non, 5ta lagmon va 6ta cola mavjud!
 // const moment = require("moment");
-
 
 // class Shop {
 //   constructor(bread, lagman, cola) {
@@ -72,7 +56,6 @@ console.log(checkContent("hello", "oehll"));
 //     const time = moment().format("HH:mm:ss");
 //     return `At ${time}, there are ${this.bread} bread, ${this.lagman} lagman, and ${this.cola} cola available!`;
 //   }
-
 
 //   sell(product, amount) {
 //     const time = moment().format("HH:mm:ss");
@@ -109,19 +92,7 @@ console.log(checkContent("hello", "oehll"));
 
 // console.log(shop.checkStock());
 
-
-
-
-
-
-
-
-
-
-
-
-
-//TASK B 
+//TASK B
 
 /* 
 Shunday function tuzing, u 1ta string parametrga ega bolsin,
@@ -143,7 +114,7 @@ MASALAN countDigits("ad2a54y79wet0sfgb9") 7ni return qiladi.*/
 
 //TASK A
 
-// Harf sifatida kiritilgan birinchi parametr, 
+// Harf sifatida kiritilgan birinchi parametr,
 // kiritilgan ikkinchi parametr tarkibida nechta ekanligini qaytaruvchi
 // Funktsiya tuzing
 
@@ -151,7 +122,7 @@ MASALAN countDigits("ad2a54y79wet0sfgb9") 7ni return qiladi.*/
 // 'engineer' so'zi tarkibida 'e' harfi 3 marotaba takrorlanganligi uchun
 // 3 sonini qaytaradi
 
-// function countLetter(word, letter) { 
+// function countLetter(word, letter) {
 //     let count = 0;
 //     for (let i = 0; i < word.length; i++) {
 //         if (word[i] === letter) {
@@ -161,7 +132,6 @@ MASALAN countDigits("ad2a54y79wet0sfgb9") 7ni return qiladi.*/
 //     return count;
 // };
 // console.log("answer:", countLetter("engineer", "e")); //3
-
 
 // console.log("JACK MA's quotes ");
 // const list = [
@@ -177,10 +147,10 @@ MASALAN countDigits("ad2a54y79wet0sfgb9") 7ni return qiladi.*/
 // function giveanAdvice(a, callback) {
 //     if(typeof a !== 'number') callback("insert a number", "null");
 //     else if(a <= 20) callback(null, list[0]);
-//     else if(a > 20 && a <=30) callback(null, list[1]); 
-//     else if(a > 30 && a <=40) callback(null, list[2]); 
-//     else if(a > 40 && a <=50) callback(null, list[3]); 
-//     else if(a > 50 && a <=60) callback(null, list[4]); 
+//     else if(a > 20 && a <=30) callback(null, list[1]);
+//     else if(a > 30 && a <=40) callback(null, list[2]);
+//     else if(a > 40 && a <=50) callback(null, list[3]);
+//     else if(a > 50 && a <=60) callback(null, list[4]);
 //     else  {
 //         setInterval(function () {
 //             callback(null, list[5]);
@@ -202,10 +172,10 @@ MASALAN countDigits("ad2a54y79wet0sfgb9") 7ni return qiladi.*/
 // async function giveanAdvice(a) {
 //     if(typeof a !== 'number') throw new Error("insert a number");
 //     else if(a <= 20) return(list[0]);
-//     else if(a > 20 && a <=30) return(list[1]); 
-//     else if(a > 30 && a <=40) return(list[2]); 
-//     else if(a > 40 && a <=50) return(list[3]); 
-//     else if(a > 50 && a <=60) return(list[4]); 
+//     else if(a > 20 && a <=30) return(list[1]);
+//     else if(a > 30 && a <=40) return(list[2]);
+//     else if(a > 40 && a <=50) return(list[3]);
+//     else if(a > 50 && a <=60) return(list[4]);
 //     else  {
 //         // setTimeout(function () {
 //         //     (list[5]);
@@ -215,7 +185,7 @@ MASALAN countDigits("ad2a54y79wet0sfgb9") 7ni return qiladi.*/
 
 ////########################
 
-//// call via then/catch 
+//// call via then/catch
 // console.log('passed here 0');
 // giveanAdvice(25).then((data) => {
 //     console.log('answer:', data);
@@ -259,10 +229,10 @@ MASALAN countDigits("ad2a54y79wet0sfgb9") 7ni return qiladi.*/
 // async function giveanAdvice(a) {
 //     if(typeof a !== 'number') throw new Error("insert a number");
 //     else if(a <= 20) return(list[0]);
-//     else if(a > 20 && a <=30) return(list[1]); 
-//     else if(a > 30 && a <=40) return(list[2]); 
-//     else if(a > 40 && a <=50) return(list[3]); 
-//     else if(a > 50 && a <=60) return(list[4]); 
+//     else if(a > 20 && a <=30) return(list[1]);
+//     else if(a > 30 && a <=40) return(list[2]);
+//     else if(a > 40 && a <=50) return(list[3]);
+//     else if(a > 50 && a <=60) return(list[4]);
 //     else  {
 //         return new Promise((resolve, reject) => {
 //             //setTimeout(() => {
